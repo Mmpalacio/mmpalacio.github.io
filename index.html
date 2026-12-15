@@ -12,7 +12,8 @@
     :root {
       --text: #000;
       --muted: #707070;
-      --accent: #8c1515; /* cardinal from the stripe — interaction states only */
+      --accent: #8c1515; /* cardinal from the stripe */
+      --rose: #a85560; /* dusty rose from the stripe */
       --rule: #e5e5e5;
       --bg: #fff;
     }
@@ -74,13 +75,13 @@
     }
     .links a { margin-right: 1.2rem; }
     a {
-      color: var(--text);
+      color: var(--accent);
       text-decoration: underline;
       text-underline-offset: 3px;
       text-decoration-thickness: 1px;
       transition: color 0.15s ease;
     }
-    a:hover { color: var(--accent); }
+    a:hover { color: #5e1010; }
     /* Top bar — name left, navigation right */
     .topbar {
       position: sticky;
@@ -162,8 +163,8 @@
     .item-title { font-weight: 500; font-style: normal; }
     .item-meta {
       font-size: 0.78rem;
-      font-weight: 400;
-      color: var(--muted);
+      font-weight: 500;
+      color: #a85560; /* dusty rose from the stripe */
       letter-spacing: 0.02em;
       text-transform: uppercase;
       margin-bottom: 0.15rem;
