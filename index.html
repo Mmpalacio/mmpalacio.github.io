@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>María Manuela Palacio Villarreal</title>
   <meta name="description" content="María Manuela Palacio Villarreal — J.S.D. candidate, Stanford Law School. Antitrust enforcement and the regulation of digital markets, at the intersection of law, economics, and computational text analysis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
       --text: #1d1d1f;
@@ -16,11 +19,13 @@
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: Georgia, 'Times New Roman', serif;
+      font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+      font-optical-sizing: auto;
       color: var(--text);
       background: var(--bg);
       margin: 0;
-      line-height: 1.6;
+      font-size: 1.04rem;
+      line-height: 1.7;
     }
     /* White hero band between the top bar and the ivory page */
     .hero {
@@ -28,14 +33,14 @@
       border-bottom: 1px solid var(--rule);
     }
     .hero-inner {
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 2.5rem 1.25rem;
+      padding: 3.5rem 1.25rem;
     }
     .container {
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 3rem 1.25rem 4rem;
+      padding: 3.5rem 1.25rem 5rem;
     }
     /* Header */
     header { margin-bottom: 2rem; }
@@ -58,15 +63,23 @@
       letter-spacing: 0.01em;
     }
     .subtitle {
-      font-size: 1.02rem;
-      color: var(--muted);
-      margin-bottom: 0.6rem;
+      font-size: 1.3rem;
+      font-weight: 300;
+      line-height: 1.5;
+      color: var(--text);
+      margin-bottom: 1.1rem;
     }
-    .links { font-size: 0.95rem; }
-    .links a { margin-right: 0.9rem; }
+    .links {
+      font-family: 'Inter', Helvetica, Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+    .links a { margin-right: 1.1rem; }
     a {
       color: var(--accent);
       text-decoration: none;
+      transition: color 0.15s ease;
     }
     a:hover { text-decoration: underline; }
     /* Top bar — name left, navigation right, in the style of a fashion/gallery site */
@@ -94,10 +107,10 @@
       flex-wrap: wrap;
     }
     .brand {
-      font-family: Helvetica, Arial, sans-serif;
-      font-size: 1.05rem;
+      font-family: 'Inter', Helvetica, Arial, sans-serif;
+      font-size: 0.95rem;
       font-weight: 600;
-      letter-spacing: 0.28em;
+      letter-spacing: 0.24em;
       text-transform: uppercase;
       color: var(--text);
       white-space: nowrap;
@@ -105,17 +118,19 @@
     .brand:hover { text-decoration: none; color: var(--accent); }
     nav {
       display: flex;
-      gap: 1.8rem;
+      gap: 1.4rem;
       flex-wrap: wrap;
-      font-size: 0.78rem;
-      font-family: Helvetica, Arial, sans-serif;
-      letter-spacing: 0.16em;
+      font-size: 0.72rem;
+      font-weight: 500;
+      font-family: 'Inter', Helvetica, Arial, sans-serif;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
     }
     nav a {
       color: var(--text);
       padding-bottom: 0.3rem;
       border-bottom: 1px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }
     nav a:hover {
       color: var(--accent);
@@ -128,36 +143,46 @@
     }
     /* Sections */
     section {
-      margin-bottom: 2.4rem;
+      margin-bottom: 3.5rem;
       scroll-margin-top: 5.5rem; /* keeps headings visible below the sticky top bar */
     }
     h2 {
-      font-size: 1.15rem;
-      font-weight: normal;
-      font-variant: small-caps;
-      letter-spacing: 0.05em;
-      color: var(--accent);
-      border-bottom: 2px solid var(--accent);
-      padding-bottom: 0.25rem;
-      margin: 0 0 0.9rem;
+      font-size: 1.55rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      padding-bottom: 0.45rem;
+      margin: 0 0 1.2rem;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg,
+        #8c1515 0%, #a85560 30%, #c48f96 55%, #c9a35c 75%, #a9a0b5 100%);
     }
     h3 {
-      font-size: 1.02rem;
-      font-weight: normal;
-      font-style: italic;
+      font-size: 1.18rem;
+      font-weight: 500;
       color: #5e1010; /* darker shade of the cardinal accent */
-      margin: 1.4rem 0 0.2rem;
+      margin: 1.7rem 0 0.25rem;
     }
     p { margin: 0 0 0.9rem; }
     ul { padding-left: 1.1rem; margin: 0; }
-    li { margin-bottom: 0.7rem; }
+    li { margin-bottom: 0.9rem; }
     .item-title { font-style: italic; }
     .item-meta {
-      font-size: 0.88rem;
+      font-size: 0.72rem;
+      font-weight: 500;
       color: var(--muted);
-      font-family: Helvetica, Arial, sans-serif;
-      letter-spacing: 0.04em;
+      font-family: 'Inter', Helvetica, Arial, sans-serif;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
+      margin-bottom: 0.15rem;
     }
     .item-desc {
       font-size: 0.95rem;
@@ -166,10 +191,11 @@
     .interests { list-style: none; padding-left: 0; }
     .interests li { margin-bottom: 0.35rem; }
     footer {
-      margin-top: 3rem;
-      padding-top: 1rem;
+      margin-top: 4rem;
+      padding-top: 1.2rem;
       border-top: 1px solid var(--rule);
-      font-size: 0.85rem;
+      font-family: 'Inter', Helvetica, Arial, sans-serif;
+      font-size: 0.8rem;
       color: var(--muted);
     }
     @media (max-width: 600px) {
