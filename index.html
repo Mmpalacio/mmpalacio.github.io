@@ -12,7 +12,7 @@
     :root {
       --text: #000;
       --muted: #707070;
-      --accent: #000;
+      --accent: #8c1515; /* cardinal from the stripe — interaction states only */
       --rule: #e5e5e5;
       --bg: #fff;
     }
@@ -80,7 +80,7 @@
       text-decoration-thickness: 1px;
       transition: color 0.15s ease;
     }
-    a:hover { color: var(--muted); }
+    a:hover { color: var(--accent); }
     /* Top bar — name left, navigation right */
     .topbar {
       position: sticky;
@@ -129,12 +129,12 @@
       transition: color 0.15s ease, border-color 0.15s ease;
     }
     nav a:hover {
-      color: var(--text);
-      border-bottom-color: var(--text);
+      color: var(--accent);
+      border-bottom-color: var(--accent);
     }
     nav a.active {
-      color: var(--text);
-      border-bottom-color: var(--text);
+      color: var(--accent);
+      border-bottom-color: var(--accent);
     }
     /* Sections */
     section {
