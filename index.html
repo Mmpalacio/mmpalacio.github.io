@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>María Manuela Palacio Villarreal</title>
+  <meta name="description" content="María Manuela Palacio Villarreal — J.S.D. candidate, Stanford Law School. Antitrust enforcement and the regulation of digital markets, at the intersection of law, economics, and computational text analysis." />
+  <style>
+    :root {
+      --text: #1d1d1f;
+      --muted: #555;
+      --accent: #8c1515; /* Stanford cardinal, used sparingly */
+      --rule: #ddd;
+      --bg: #f5f3ee; /* soft ivory page background */
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: var(--text);
+      background: var(--bg);
+      margin: 0;
+      line-height: 1.6;
+    }
+    /* White hero band between the top bar and the ivory page */
+    .hero {
+      background: #fff;
+      border-bottom: 1px solid var(--rule);
+    }
+    .hero-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+    /* Header */
+    header { margin-bottom: 2rem; }
+    .header-row {
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+    .photo {
+      width: 130px;
+      height: 160px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--rule);
+    }
+    h1 {
+      font-size: 1.7rem;
+      font-weight: normal;
+      margin: 0 0 0.3rem;
+      letter-spacing: 0.01em;
+    }
+    .subtitle {
+      font-size: 1.02rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+    .links { font-size: 0.95rem; }
+    .links a { margin-right: 0.9rem; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    /* Top bar — name left, navigation right, in the style of a fashion/gallery site */
+    .topbar {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      z-index: 10;
+      border-bottom: 1px solid var(--rule);
+    }
+    /* Painterly accent stripe — palette drawn from rose, coral, ochre, and lavender grey */
+    .accent-stripe {
+      height: 4px;
+      background: linear-gradient(90deg,
+        #8c1515 0%, #c94f4f 22%, #e89aa6 45%, #e8a13d 68%, #c9bfca 88%, #f2c9c4 100%);
+    }
+    .topbar-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .brand:hover { text-decoration: none; color: var(--accent); }
+    nav {
+      display: flex;
+      gap: 1.8rem;
+      flex-wrap: wrap;
+      font-size: 0.78rem;
+      font-family: Helvetica, Arial, sans-serif;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    nav a {
+      color: var(--text);
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid transparent;
+    }
+    nav a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+      text-decoration: none;
+    }
+    nav a.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+    /* Sections */
+    section {
+      margin-bottom: 2.4rem;
+      scroll-margin-top: 5.5rem; /* keeps headings visible below the sticky top bar */
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: normal;
+      font-variant: small-caps;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 0.25rem;
+      margin: 0 0 0.9rem;
+    }
+    h3 {
+      font-size: 1.02rem;
+      font-weight: normal;
+      font-style: italic;
+      color: #5e1010; /* darker shade of the cardinal accent */
+      margin: 1.4rem 0 0.2rem;
+    }
+    p { margin: 0 0 0.9rem; }
+    ul { padding-left: 1.1rem; margin: 0; }
+    li { margin-bottom: 0.7rem; }
+    .item-title { font-style: italic; }
+    .item-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-family: Helvetica, Arial, sans-serif;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .item-desc {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .interests { list-style: none; padding-left: 0; }
+    .interests li { margin-bottom: 0.35rem; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .header-row { flex-direction: column; }
+      nav a { margin-right: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="accent-stripe"></div>
+    <div class="topbar-inner">
+      <h1 style="margin:0; font-size:inherit; font-weight:inherit;"><a class="brand" href="#top">María Manuela Palacio</a></h1>
+      <nav>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+        <a href="#working-papers">Work in Progress</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#code">Code</a>
+        <a href="#experience">Experience</a>
+        <a href="#writing">Writing</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="hero" id="top">
+    <div class="hero-inner">
+      <div class="header-row">
+        <!-- Optional photo: upload photo.jpg to your repository, or delete this <img> line -->
+        <img class="photo" src="photo.jpg" alt="María Manuela Palacio Villarreal" onerror="this.style.display='none'" />
+        <div>
+          <div class="subtitle">
+            Doctor of Science of Law (J.S.D.) candidate at Stanford Law School. Her research is in antitrust enforcement
+            and the regulation of digital markets, at the intersection of law, economics, and
+            computational text analysis.
+          </div>
+          <div class="links">
+            <a href="mailto:mpalacio@stanford.edu">mpalacio@stanford.edu</a>
+            <a href="https://law.stanford.edu/maria-palacio/">Stanford Profile</a>
+            <a href="https://www.linkedin.com/in/mar%C3%ADa-manuela-palacio-villarreal-">LinkedIn</a>
+            <a href="https://github.com/Mmpalacio">GitHub</a>
+            <a href="cv.pdf">CV (PDF)</a> <!-- upload cv.pdf to your repository -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <section id="research">
+      <h2>Research</h2>
+      <p>
+        Her research asks how competition authorities keep up with the markets they regulate.
+        Digital markets change quickly; the legal categories regulators use to spot harm change
+        slowly. Using text analysis of large collections of consumer complaints, she measures
+        that gap and studies what it costs in enforcement.
+      </p>
+      <p>
+        Her work spans competition enforcement in digital and platform markets, computational
+        antitrust, consumer complaints as regulatory evidence, cartel detection, and the design
+        of enforcement institutions.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education &amp; Recognition</h2>
+      <ul>
+        <li>
+          <div class="item-meta">Expected 2027 · Stanford, CA</div>
+          <span class="item-title">Doctor of the Science of Law (J.S.D.), Candidate</span>,
+          Stanford Law School · M.S. of Law (J.S.M.), 2023
+          <div class="item-desc">
+            John M. Olin Fellow in Law and Economics. Levin Fellow in Public Service and Public
+            Interest Law. Senior Manuscript Editor, CodeX Computational Antitrust Project
+            (Stanford Center for Legal Informatics).<br />
+            J.S.M. thesis: <span class="item-title">Regulatory Issues in Digital Multisided
+            Platforms. Evidence from a Text Classification Analysis of Consumer Complaints against
+            Rappi, 2016–2023</span>. Advised by Julian Nyarko.
+          </div>
+        </li>
+        <li>
+          <div class="item-meta">2018 · Bogotá</div>
+          <span class="item-title">Bachelor of Law (J.D. equivalent), Minor in Philosophy</span>,
+          Universidad de los Andes
+          <div class="item-desc">Admitted to practice law in Colombia, 2018.</div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="working-papers">
+      <h2>Work in Progress</h2>
+      <p>
+        Three projects on one theme: what a regulator can see depends on the categories and
+        thresholds it uses, and the harms that fall outside them go unaddressed.
+      </p>
+
+      <h3>Can Regulators Keep Up With Fast-Moving Digital Markets?</h3>
+      <div class="item-meta">Working paper · Rappi · SIC Colombia</div>
+      <p class="item-desc">
+        Consumer complaints and the discovery of emerging harm. Using complaints filed against the
+        delivery platform Rappi with Colombia's competition authority, the paper measures how
+        complaint categories drift in meaning as the market changes, and finds that emerging harms
+        appear in consumer narratives before the taxonomy has a code for them.
+      </p>
+
+      <h3>Blind Spots in Retail Banking Oversight</h3>
+      <div class="item-meta">Working paper · CFPB complaint narratives</div>
+      <p class="item-desc">
+        Consumer complaints and the limits of regulatory learning. Drawing on roughly 141,000
+        consumer-complaint narratives filed with the U.S. Consumer Financial Protection Bureau,
+        the paper finds that harms with no matching code in the issue taxonomy fall outside routine
+        supervision, enforcement, and rulemaking, even when consumers describe them clearly.
+      </p>
+
+      <h3>Acquired</h3>
+      <div class="item-meta">Working paper · Antitrust &amp; AI hardware</div>
+      <p class="item-desc">
+        Financial foreclosure in the AI hardware industry. Drawing on venture-capital data from
+        1985 to 2025, business-dynamics statistics, a 775-firm sample of the hardware stack, and a
+        patent panel, the paper shows how incumbents acquire startups through serial deals priced
+        below the federal merger-review threshold, a pattern antitrust agencies never see in
+        aggregate. It reframes this as financial foreclosure: repeated acquisitions raise the cost
+        of capital for independent entrants and steer innovation toward technologies that
+        complement incumbents.
+      </p>
+
+      <p class="item-desc">
+        A fourth, theoretical strand, <span class="item-title">Mechanism Design for Regulatory
+        Learning</span>, proposes institutional designs for adaptive enforcement that keep pace
+        with drift without surrendering legal predictability.
+      </p>
+    </section>
+
+    <section id="presentations">
+      <h2>Selected Presentations</h2>
+      <ul>
+        <li>
+          <a href="https://cyber.fsi.stanford.edu/content/trust-and-safety-research-conference-2025">Trust and Safety Research Conference (4th annual)</a>.
+          Stanford Cyber Policy Center, 2025.
+        </li>
+        <li>
+          <a href="https://datascience.stanford.edu/events/computational-market-design-center/market-design-age-ai">Market Design in the Age of AI</a>.
+          Computational Market Design Center, Stanford.
+        </li>
+        <li>
+          <a href="https://law.stanford.edu/codex-the-stanford-center-for-legal-informatics/projects/computational-antitrust/">Computational Antitrust Annual Conference</a>.
+          Stanford CodeX. Speaker, 2025; moderator, 2023.
+        </li>
+        <li>
+          <a href="https://www.internationalcompetitionnetwork.org/featured/2019-icn-annualconference/">ICN Annual Conference, panel on online vertical restraints</a>.
+          International Competition Network, 2019.
+        </li>
+        <li>
+          <a href="https://oe.cd/laccf">Latin American and Caribbean Competition Forum, session on payment card interchange fees</a>.
+          OECD and Inter-American Development Bank, 2021.
+        </li>
+        <li>
+          <a href="https://www.youtube.com/watch?v=KUa3GdF1Ewc">Workshop on Gender-Inclusive Competition Policy</a>.
+          OECD, 2021.
+        </li>
+        <li>VI International Competition Congress. Superintendency of Industry and Commerce, Colombia.</li>
+        <li>Additional talks to enforcement officials and policymakers at OECD, ICN, and IDB fora, 2019–2022.</li>
+      </ul>
+    </section>
+
+    <section id="code">
+      <h2>Code</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/Mmpalacio/nlp_classification_project">nlp_classification_project</a>
+          <div class="item-desc">Text classification analysis of consumer complaints (Jupyter Notebook). Companion code to the research on consumer complaints and emerging harm in digital markets.</div>
+        </li>
+        <li>
+          <a href="https://github.com/Mmpalacio/semis_vc_project">semis_vc_project</a>
+          <div class="item-desc">Venture-capital and acquisitions analysis in the semiconductor and AI hardware industry (Python). Companion code to <span class="item-title">Acquired</span>.</div>
+        </li>
+      </ul>
+      <p class="item-desc">Full profile at <a href="https://github.com/Mmpalacio">github.com/Mmpalacio</a>.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul>
+        <li>
+          <div class="item-meta">2024 · Los Angeles &amp; San Francisco</div>
+          <span class="item-title">Honors Intern, Antitrust Section</span>,
+          California Department of Justice, Public Rights Division
+          <div class="item-desc">
+            Supported active antitrust investigations in technology and consumer markets, analyzing
+            pricing and retention data and drafting research memos for the Deputy Attorneys General.
+          </div>
+        </li>
+        <li>
+          <div class="item-meta">2017–2022 · Bogotá</div>
+          <span class="item-title">Competition Policy Advisor; Case Handler, Antitrust and Cartel Division</span>,
+          Superintendency of Industry and Commerce, Colombia's competition authority
+          <div class="item-desc">
+            Led the investigation that uncovered a nationwide bid-rigging cartel in public
+            transportation (43 companies, 64 individuals, ~$64.8M estimated harm), and advised
+            senior leadership on digital-markets enforcement and OECD competition policy.
+          </div>
+        </li>
+        <li>
+          <div class="item-meta">2020–2022 · Bogotá</div>
+          <span class="item-title">Assistant Professor, Government Contracts</span>,
+          Universidad de los Andes School of Law
+          <div class="item-desc">
+            Taught bid-rigging detection, procurement governance, and dispute resolution, and
+            cofounded the Government Contracts Research Group.
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="writing">
+      <h2>Selected Writing</h2>
+      <ul>
+        <li>Palacio, M. (2022). Data Screening Tools for Competition Investigations. 136th OECD Working Party 3.</li>
+        <li>Martinez, S., Palacio, M., &amp; Ramirez, R. (2021). Competition and Payment Card Interchange Fees. Background Note, Superintendency of Industry and Commerce.</li>
+        <li>Diaz, F., Palacio, M., &amp; Sanz, L. (2019). Merger Control in Dynamic Markets. OECD Global Forum on Competition.</li>
+        <li>Palacio, M. (2020). Startups, Killer Acquisitions and Merger Control. 133rd OECD Competition Committee.</li>
+        <li>Palacio, M. (2020). Abuse of Dominance in Digital Markets. OECD Global Forum on Competition.</li>
+        <li>15+ additional OECD country contributions on merger control, digital markets, and enforcement cooperation available on request.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <a href="mailto:mpalacio@stanford.edu">mpalacio@stanford.edu</a><br />
+      María Manuela Palacio Villarreal · Stanford, California
+    </footer>
+
+  </div>
+
+  <script>
+    // Highlights the nav link for the section currently on screen
+    const links = document.querySelectorAll('nav a');
+    const sections = [...links].map(a => document.querySelector(a.getAttribute('href')));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          links.forEach(a => a.classList.toggle('active',
+            a.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    sections.forEach(s => s && observer.observe(s));
+  </script>
+</body>
+</html>
